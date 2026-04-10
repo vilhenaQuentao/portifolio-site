@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-size: 1.6rem;
+
+    /*  FUNDO */
+    background: radial-gradient(circle at 20% 20%, #0f0f1a, #020617);
+    color: #e5e7eb;
+}
+
+/*  (ESPAÇO DO TOPO) */
+header {
+    padding-top: 12rem; /* cria espaço sem quebrar layout */
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== TIPOGRAFIA ===== */
+
+h1 {
+    font-size: 5rem;
+    font-weight: 800;
+
+    background: linear-gradient(90deg, #a855f7, #22d3ee);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    line-height: 1.2; /* evita corte do texto */
+}
+
+.secondary-title {
+    font-size: 3.8rem;
+    font-weight: 700;
+    color: #f1f5f9;
+}
+
+p {
+    color: #9ca3af;
+    line-height: 2.6rem;
+}
+
+/* ===== BOTÕES ===== */
+
+.btn {
+    padding: 1.2rem 3rem;
+    border-radius: 1.2rem;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+
+    background: linear-gradient(135deg, #a855f7, #22d3ee);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 10px 30px rgba(168, 85, 247, 0.4);
+}
+
+/* ===== GLASS ===== */
+
+.glass {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 1.5rem;
+}
+
+/* ===== IMAGEM ===== */
+
+.header__image img {
+    width: 300px; /* levemente menor */
+    max-width: 100%;
+    border-radius: 2rem;
+
+    box-shadow: 0 0 40px rgba(168, 85, 247, 0.3);
+    transition: 0.4s;
+}
+
+.header__image img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== LINKS ===== */
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header__links a {
+    background: rgba(255,255,255,0.05);
+    padding: 1rem;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.header__links a:hover {
+    background: linear-gradient(135deg, #a855f7, #22d3ee);
+    transform: translateY(-3px);
+}
+
+/* ===== LAYOUT ===== */
+
+.max-width {
+    max-width: 120rem;
+    margin: 0 auto;
+    padding: 0 4rem;
+}
+
+/* ===== RESPONSIVO ===== */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 4rem;
+    }
+
+    header {
+        padding-top: 8rem; /* menor no mobile */
+    }
+
+    .header__image img {
+        width: 240px;
+    }
+}

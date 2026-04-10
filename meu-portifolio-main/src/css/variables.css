@@ -1,0 +1,16 @@
+:root {
+    --bcg-color: #020617;              /* fundo mais profundo (quase preto azul) */
+    --white: #e2e8f0;                  /* branco mais suave (menos agressivo) */
+    --text-color: #cbd5f5;             /* texto confortável de ler */
+    
+    --primary-color: #3b82f6;          /* azul moderno (destaque principal) */
+    --secondary-color: #22c55e;        /* verde neon suave (detalhes premium) */
+    
+    --dark-secondary-color: #0f172a;   /* cards e navbar */
+    --tertiary-color: #1e293b;         /* elementos neutros */
+    --light-tertiary-color: #334155;   /* bordas e hover */
+    
+    --tertiary-color-rgb: 30, 41, 59;
+
+    --font-family: 'DM Sans', sans-serif;
+}
